@@ -1,0 +1,16 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: simpleapplication3
+  description: A simple nextjs application
+  annotations:
+    backstage.io/kubernetes-id: simpleapplication3
+    backstage.io/kubernetes-label-selector: 'app.kubernetes.io/name=simpleapplication3'
+    backstage.io/source-location: url:https://github.com/erikrudlang/simpleapplication3
+    backstage.io/techdocs-ref: .
+    github.com/project-slug: erikrudlang/simpleapplication3
+spec:
+  type: website
+  system: system:default/examples
+  lifecycle: dev
+  owner: user:default/erudlang
